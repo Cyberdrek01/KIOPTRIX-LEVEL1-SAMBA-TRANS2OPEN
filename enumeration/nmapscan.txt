@@ -1,13 +1,8 @@
-# Nmap scan: 
-## Command used:
 
-```bash
-nmap -A 10.10.0.3
-```
+---
 
-## Nmap output:
+## 📄 1. nmap_scan.txt
 
-```bash
 ┌──(kali㉿kali)-[~]
 └─$ nmap -A 10.10.0.3    
 Starting Nmap 7.95 ( https://nmap.org ) at 2026-02-25 22:23 IST
@@ -71,3 +66,9 @@ HOP RTT     ADDRESS
 OS and Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
 Nmap done: 1 IP address (1 host up) scanned in 33.54 seconds
 ```
+
+
+Command used:
+
+```bash
+nmap -A -sV 10.10.0.3
