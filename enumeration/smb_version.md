@@ -2,11 +2,15 @@
 
 ## Command used:
 
+run metasploit
 ```bash
 msfconsole
 ```
+Inside metasploit  
 ```bash
 use auxiliary/scanner/smb/smb_version
+set rhost <target ip>
+run
 ```
 
 ## Output:
