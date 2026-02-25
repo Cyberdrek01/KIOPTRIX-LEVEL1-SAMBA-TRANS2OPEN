@@ -1,0 +1,6 @@
+Currently scanning: 10.10.0.0/24   |   Screen View: Unique Hosts
+
+IP              At MAC Address       Count     Len  MAC Vendor / Hostname
+----------------------------------------------------------------------------
+10.10.0.1       08:00:27:aa:bb:cc    1         60   PCS Systemtechnik GmbH
+10.10.0.3       08:00:27:dd:ee:ff    1         60   PCS Systemtechnik GmbH
