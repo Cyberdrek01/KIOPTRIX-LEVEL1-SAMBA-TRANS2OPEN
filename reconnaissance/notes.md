@@ -10,8 +10,8 @@ ARP scanning using netdiscover.
 
 ```bash
 netdiscover
-
-**Findings**
+```
+## Findings
 
 Target identified at IP: 10.10.0.3
 
@@ -19,7 +19,7 @@ MAC vendor: PCS Systemtechnik GmbH
 
 Likely VirtualBox guest environment
 
-**Observations**
+## Observations
 
 Target machine is within the same host-only network.
 
