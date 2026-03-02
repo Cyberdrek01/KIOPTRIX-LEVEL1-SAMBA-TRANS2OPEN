@@ -1,0 +1,3 @@
+Root shell successfully obtained via Samba trans2open exploit.
+
+System fully compromised with administrative privileges.
