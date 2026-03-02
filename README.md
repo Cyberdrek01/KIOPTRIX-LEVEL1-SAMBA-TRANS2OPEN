@@ -195,13 +195,40 @@ Since Samba runs as root, exploitation results in full system compromise.
 ```
 kioptrix-level1-samba-trans2open/
 │
+├── README.md
+├── LICENSE
+├── .gitignore
+│
+├── lab-setup/
+│   ├── <a href="environment.md">environment.md</a>
+│   └── <a href="network_details.md">networkdetails.md</a>
+│
 ├── reconnaissance/
+│   ├── <a href="netdiscover.txt">netdiscover.txt</a>
+│   └── notes.md
+│
 ├── enumeration/
+│   ├── nmap_scan.txt
+│   ├── smb_version.txt
+│   └── service_analysis.md
+│
 ├── exploitation/
+│   ├── exploit_reference.md
+│   └── execution_reference.txt
+│
 ├── proof/
+│   ├── privilege_verification.txt
+│   └── root_access.txt
+│
 ├── mitigation/
-├── screenshots/
-└── lab-setup/
+│   └── defensive_recommendations.md
+│
+└── screenshots/
+    ├── 01_netdiscovery.png
+    ├── 02_nmap.png
+    ├── 03_msfconsole.png
+    ├── 04_smb_enum.png
+    └── 05_exploit_root.png
 ```
 
 ---
