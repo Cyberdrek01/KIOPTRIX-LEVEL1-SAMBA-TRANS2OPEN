@@ -200,11 +200,11 @@ kioptrix-level1-samba-trans2open/
 ├── .gitignore
 │
 ├── lab-setup/
-│   ├── <a href="environment.md">environment.md</a>
-│   └── <a href="network_details.md">networkdetails.md</a>
+│   ├── environment.md
+│   └── network_details.md
 │
 ├── reconnaissance/
-│   ├── <a href="netdiscover.txt">netdiscover.txt</a>
+│   ├── netdiscover.txt
 │   └── notes.md
 │
 ├── enumeration/
